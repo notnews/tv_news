@@ -1,0 +1,18 @@
+# TV news
+
+How much of a channel's programming can we study with the available transcripts? [Coverage by channel](coverage/) documents which programs and years each collection represents, what counts as text, and where the gaps remain.
+
+| Channel | Programs and period | Evidence |
+|---|---|---|
+| [CNN](coverage/cnn.md) | Three evening series, 2010–2024 | Website pages, non-airing notices and recovered material |
+| [Fox News](coverage/fox_news.md) | 30 programs, 2003–2022 | Website transcripts and excerpts, with separate caption evidence |
+
+Start with the channel page that matches your source. Each links to counts by program and year and the release that supplied the data. The collections cover different programs, periods and types of text. A difference between their percentages cannot tell us which network transcribes more of its broadcasts.
+
+## How the projects fit together
+
+- [TV News Calendar](https://github.com/notnews/tv_news_calendar) supplies independent expectations for weekday hours in 2022–2025. The older release summaries here retain each collection's own calendar.
+- [Coverage](coverage/) brings together evidence about recordings, transcripts and repeated material. A repeated hour counts twice when studying exposure. When studying distinct episodes, check the dialogue before counting it twice.
+- The [CNN](https://github.com/notnews/cnn_transcripts) and [Fox News](https://github.com/notnews/fox_news_transcripts) repositories document how the source collections were built.
+
+The public files contain aggregate counts and code. The source releases have their own access terms.

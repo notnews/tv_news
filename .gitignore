@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/README.md
+!/coverage/
+!/coverage/README.md
+!/coverage/build.py
+!/coverage/test_build.py
+!/coverage/cnn.md
+!/coverage/fox_news.md
+!/coverage/cnn.csv
+!/coverage/fox_news.csv

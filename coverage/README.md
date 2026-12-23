@@ -1,0 +1,22 @@
+# Coverage by channel
+
+[CNN](cnn.md) · [Fox News](fox_news.md)
+
+The unit in both release summaries is a **program-date**. If two pages cover a program on one scheduled date, the date counts once. An excerpt can establish that some text exists. It cannot establish how much of the episode survives.
+
+For a range of years, sum the numerator and denominator separately before dividing. A missing program-year row means that the release calendar has no expected dates for that combination. A zero in a row means the calendar includes dates but the indicated source contributes none.
+
+## Cite a result
+
+Link to the channel page and cite the underlying release named there. For a fixed reference, open the page on GitHub and press **y** to pin its URL to a commit. Report the program set, period, text source and denominator with the result.
+
+## Reproduce the tables
+
+The CSVs can be read without the restricted source files. To rebuild them with research access, extract `inventory/broadcasts.csv` from the Fox V3.4 inventory. Keep the CNN V6 revision 2 coverage ZIP intact. Run the following from the project root with Python 3.9 or later.
+
+```sh
+python3 coverage/build.py /path/to/inventory/broadcasts.csv /path/to/CNN-coverage-2010-2024-revision-2.zip
+python3 -m unittest discover -s coverage
+```
+
+The script rejects duplicate program-date keys. It writes only program-year counts. The tests check the published totals and how overlapping sources contribute.
