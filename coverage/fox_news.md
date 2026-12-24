@@ -10,7 +10,7 @@ The Fox website collection contains a transcript or excerpt on **22,870 of 46,74
 | Internet Archive captions | 5,540 | 28,410 |
 | UCLA captions | 2,059 | 30,469 |
 
-See [recovery and remaining gaps](fox_recovery.md) for the separate review of additional captions, corrected pages and licensed documents.
+The [recovery review](fox_recovery.md) and [early interviews](fox_early.md) bring the count to **38,003 of 46,744** after checking assignments and adding new text. [V3.5](https://doi.org/10.5281/zenodo.25598030) includes the selections. The table above preserves the earlier candidate counts.
 
 ## Why the source matters
 

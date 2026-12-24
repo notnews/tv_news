@@ -74,4 +74,4 @@ The `episode_added` column marks **40 of the remaining dates** with related epis
 
 [recovery.py](recovery.py) aggregates an access-restricted research panel and verifies the release totals for each program and year. With the panel, run `python3 coverage/recovery.py /path/to/fox_panel.csv` from the project root. The public tests check the aggregate identities and example decisions. They cannot reconstruct the underlying text matches without the source collections.
 
-Use `inventory + gained - held_back = supported` and `scheduled - supported = remaining`. Sum counts across years before dividing. Cite this table separately from the website release and pin the GitHub link to a commit. No source release was amended.
+Use `inventory + gained - held_back = supported` and `scheduled - supported = remaining`. Sum counts across years before dividing. Cite this table separately from the website release and pin the GitHub link to a commit. [V3.5](https://doi.org/10.5281/zenodo.25598030) preserves the six V3.4 downloads and adds this panel in `fox-recovery.zip` and the follow-up in `fox-early.zip`.

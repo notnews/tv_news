@@ -44,7 +44,24 @@ Restricting the additions to dates with at least one strong match to the process
 
 ## What remains recoverable
 
-Two old acquisition logs identify 25,376 distinct NewsBank record numbers for Fox-labeled material. We extracted bibliographic fields only. We linked 11,951 records to 1,803 initially unresolved dates using the show and date, keeping weekend editions and unrelated series separate. The [restricted release](https://github.com/notnews/fox_news_transcripts) includes a retrieval list for 1,524 dates still open. Several numbers can describe the same interview. The list keeps all numbers and suggests the longest reported item first. A record number has not been tested against a current subscription. A logged title or a processed word sequence earns no text credit.
+Two old acquisition logs identify 25,376 distinct NewsBank record numbers for Fox-labeled material. We extracted bibliographic fields only. We linked 11,951 records to 1,803 initially unresolved dates using the show and date, keeping weekend editions and unrelated series separate. The [restricted V3.5 release](https://doi.org/10.5281/zenodo.25598030) includes a retrieval list for 1,524 dates still open. Several numbers can describe the same interview. The list keeps all numbers and suggests the longest reported item first. We have not tested these numbers against a current subscription. A logged title or a processed word sequence earns no text credit.
+
+**Where to start with NewsBank.** In `fox-early.zip`, `early/newsbank_targets.csv` has one row per open date with a lead. The 1,524 dates fall in 2003 (702), 2004 (515), 2005 (38) and 2007 (269). For longer passages, start with the first 101 rows. Each has an item with reported length of at least 4,000. That cutoff sets a search priority. Length alone cannot establish that an item covers an entire show.
+
+The 9,878 record numbers suggest 7,310 initial lookups if we group identical nonblank titles of the same reported length within a program-date and keep untitled items separate. For example, the November 30, 2007 *Big Story* has two IDs for the same headline and length of 8,509. Keep both IDs until the text can be compared. The number of distinct interviews remains unknown.
+
+### Why Fox Report needs another source
+
+Of 1,679 open *Fox Report* dates, 1,367 precede the September 29, 2006 start of our UCLA Fox files. The rest concentrate on weekends. From that start through July 1, 2009, we compared the scheduled dates with every Fox program in two UCLA inventories.
+
+| Eastern dates | Scheduled | Any Fox text in original files | Any Fox text in historical export | Fox Report supported | Still open |
+|---|---:|---:|---:|---:|---:|
+| Weekdays | 719 | 716 | 716 | 694 | 25 |
+| Weekends | 288 | 32 | 125 | 1 | 287 |
+
+The [historical export](https://github.com/notnews/lacc/tree/895970dd3e06c8aee0e47855b520cef8b5336603/coverage) counts transformed words. Of 125 weekend dates with text, 124 carry the label *The Half Hour News Hour*. None carry a *Fox Report* label. In the original files just three weekend recordings with text start in the 7 p.m. Eastern hour. October 21, 2007 is labeled as a Republican debate, May 31, 2008 as the Democratic delegate dispute and August 16, 2008 as *Fox Report*. Only the last contributes. The schedule assumes a daily program in this period. These gaps describe the available files and cannot establish whether a given edition aired.
+
+To check both sources, extract `fox-early.zip` and `fox-inventory.zip` from V3.5. Run [the source check](early_sources.py) from the repository root with `python3 coverage/early_sources.py /path/to/early /path/to/inventory`. It reads the dated decisions, the two NewsBank indexes, `ucla_recordings.csv` and `lacc.csv`. The two UCLA columns overlap.
 
 ## Use the tables
 
