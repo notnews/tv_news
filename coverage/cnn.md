@@ -2,6 +2,8 @@
 
 [Counts by program and year](cnn.csv) · [CNN transcripts](https://github.com/notnews/cnn_transcripts) · [V6 release](https://doi.org/10.5281/zenodo.25476484)
 
+The [16-program V7 review](cnn_v7.md) extends this comparison and preserves the V6 counts below. It also documents text corrections that leave the date counts unchanged.
+
 The [original Harvard collection](https://doi.org/10.7910/DVN/ISDPJU) contains text on **9,070 of 9,845 scheduled weekday program-dates (92%)**. Excluding 372 dates where CNN supplied only non-airing notices gives **9,070 of 9,473 (96%)**. The V6 audit identifies 11 additional dates with text.
 
 | Program | Scheduled | Notice only | After exclusions | Original text | With additions |

@@ -1,6 +1,6 @@
 # Coverage by channel
 
-[CNN](cnn.md) · [Fox News](fox_news.md) · [What Vanderbilt can establish](vanderbilt.md)
+[CNN](cnn_v7.md) · [CNN evening study](cnn.md) · [Fox News](fox_news.md) · [What Vanderbilt can establish](vanderbilt.md)
 
 The unit in both release summaries is a **program-date**. If two pages cover a program on one scheduled date, the date counts once. An excerpt can establish that some text exists. It cannot establish how much of the episode survives.
 
@@ -14,7 +14,7 @@ Link to the channel page and cite the underlying release named there. For a fixe
 
 ## Reproduce the tables
 
-The CSVs can be read without the restricted source files. To rebuild them with research access, extract `inventory/broadcasts.csv` from the Fox V3.4 inventory. Keep the CNN V6 revision 2 coverage ZIP intact. Run the following from the project root with Python 3.9 or later.
+The CSVs can be read without the restricted source files. For the 16-program study, follow the [V7 instructions](cnn_v7.md#reproduce). To rebuild the two original summaries with research access, extract `inventory/broadcasts.csv` from the Fox V3.4 inventory. Keep the CNN V6 revision 2 coverage ZIP intact. Run the following from the project root with Python 3.9 or later.
 
 ```sh
 python3 coverage/build.py /path/to/inventory/broadcasts.csv /path/to/CNN-coverage-2010-2024-revision-2.zip
