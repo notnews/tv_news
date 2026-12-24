@@ -34,3 +34,14 @@
 !/coverage/cnn_repairs.csv
 !/coverage/test_cnn_v7.py
 !/coverage/cnn_v7.md
+!/coverage/cnn_dialogue.py
+!/coverage/cnn_sources.py
+!/coverage/test_cnn_sources.py
+!/coverage/cnn_source_review.csv
+!/coverage/cnn_midday.csv
+!/coverage/cnn_open.csv
+!/coverage/cnn_newsbank.csv
+!/coverage/cnn_vanderbilt.csv
+!/coverage/cnn_pairs.csv
+!/coverage/cnn_sources.csv
+!/coverage/cnn_sources.md

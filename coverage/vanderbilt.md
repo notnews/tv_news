@@ -1,6 +1,6 @@
 # What Vanderbilt can establish
 
-[Annual counts](vanderbilt_years.csv) · [Daily records](vanderbilt_days.csv) · [Historical Fox check](vanderbilt_historical_check.csv) · [Fox recovery](fox_recovery.md) · [CNN release](cnn.md)
+[Annual counts](vanderbilt_years.csv) · [Daily records](vanderbilt_days.csv) · [Historical Fox check](vanderbilt_historical_check.csv) · [Fox recovery](fox_recovery.md) · [CNN excerpt comparison](cnn_sources.md#source-limits) · [CNN release](cnn.md)
 
 Use a dated Vanderbilt excerpt to corroborate dialogue. A blank date leaves the airing unknown. A calendar title alone can identify the wrong program. The Vanderbilt files provide no basis for treating a full network day, or even a whole hour of dialogue, as recovered.
 

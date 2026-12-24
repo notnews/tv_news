@@ -1,6 +1,6 @@
 # CNN transcript coverage across 16 programs
 
-[Program-year counts](cnn_v7.csv) · [Dated decisions](cnn_review.csv) · [Text repairs](cnn_repairs.csv) · [V7 on Zenodo](https://doi.org/10.5281/zenodo.25556385) · [Earlier evening study](cnn.md)
+[Later source review and updated counts](cnn_sources.md) · [Program-year counts](cnn_v7.csv) · [Dated decisions](cnn_review.csv) · [Text repairs](cnn_repairs.csv) · [V7 on Zenodo](https://doi.org/10.5281/zenodo.25556385) · [Earlier evening study](cnn.md)
 
 **The V7 calendar has 39,391 scheduled program-dates. The release marks 37,485 as represented. The review adds text for 70 dates and identifies eight preemptions.** This brings the number with some text to 37,555, about 95%. The denominator stays fixed. A date can have several pages, a partial interview or a repeat. These figures cannot establish full episodes or hours of coverage.
 

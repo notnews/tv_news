@@ -1,10 +1,12 @@
 # Coverage by channel
 
-[CNN](cnn_v7.md) · [CNN evening study](cnn.md) · [Fox News](fox_news.md) · [What Vanderbilt can establish](vanderbilt.md)
+[CNN recovery](cnn_sources.md) · [CNN V7](cnn_v7.md) · [CNN evening study](cnn.md) · [Fox News](fox_news.md) · [What Vanderbilt can establish](vanderbilt.md)
 
 The unit in both release summaries is a **program-date**. If two pages cover a program on one scheduled date, the date counts once. An excerpt can establish that some text exists. It cannot establish how much of the episode survives.
 
 For a range of years, sum the numerator and denominator separately before dividing. A missing program-year row means that the release calendar has no expected dates for that combination. A zero in a row means the calendar includes dates but the indicated source contributes none.
+
+The [CNN recovery study](cnn_sources.md) adds 61 program-dates to the first V7 review. Its [program-year counts](cnn_sources.csv) and [worklist](cnn_open.csv) distinguish named-program text from evidence of other programming in the same hour.
 
 The [Fox recovery study](fox_recovery.md) adds a [program-year table](fox_recovery.csv) of gains, exclusions and remaining gaps. It uses the same Fox dates as the release summary. The [early interview follow-up](fox_early.md) adds 603 dates, with [page-level receipts](fox_early_pages.csv) and [updated counts](fox_early.csv). The [restricted V3.5 archive](https://doi.org/10.5281/zenodo.25598030) includes the recovered texts and decisions. Start with `EARLY-V3.5.md` for the combined selection.
 
