@@ -38,3 +38,19 @@ Check the program and the hour separately. Keep the original schedule fixed, the
 | A disputed website date | The [Schweizer transcript](https://www.foxnews.com/transcript/peter-schweizer-reveals-george-stephanopoulos-deep-ties-to-the-clintons) says May 19, 2015. Fox's [video index](https://www.foxnews.com/html-video-sitemap/2015/may/19) gives the [clip](https://www.foxnews.com/video/4243580346001) an image filename ending in 051815 and a timestamp equivalent to 11:07 p.m. Eastern on May 18. | Preserve the printed date and mark May 18 as likely. Check the May 19 evening broadcast separately. |
 
 For an episode study, compare dialogue with both the proposed match and competing dates. A compilation can reuse several interviews and add new commentary. For a study of exposure, retain every airing. For a study of transcript length, distinguish an excerpt from a longer version even when both cover the same date.
+
+## Was Geraldo really missing?
+
+The release uses a weekend proxy for *Geraldo at Large*. It expects a program at 10 p.m. Eastern on both Saturday and Sunday. In [62 checks with links to both sources](fox_weekends.csv), only **six** regular episodes appear in the weekly ratings listings. All six were on Saturdays. Eight Archive recordings carry the regular title. The captions explain the difference.
+
+| Decision | Hours | Evidence |
+|---|---:|---|
+| regular_supported | 6 | The listing, recording label and dialogue agree on Geraldo. |
+| wrong_recording_label | 2 | Despite the label, the listing and captions identify a different program. |
+| stossel_in_slot | 32 | The weekly listing and the Archive label both indicate Stossel, including one special. |
+| other_listing | 20 | Both sources point away from the regular show. They can disagree on the replacement. |
+| related_special_review | 2 | The listing names Geraldo Rivera Reports. Keep the possible connection to the regular show open. |
+
+For example, the [October 14–20 listing](https://sonofthebronx.blogspot.com/2013/10/fox-news-channel-msnbc-cnn-and-hln_24.html) puts Geraldo on Saturday and Stossel on Sunday. On [November 2](https://sonofthebronx.blogspot.com/2013/11/fox-news-channel-msnbc-cnn-and-hln_6.html), the [recording labeled Geraldo](https://archive.org/details/FOXNEWSW_20131103_020000_Geraldo_at_Large) opens with Bret Baier introducing a special. On [March 15](https://sonofthebronx.blogspot.com/2014/03/fox-news-channel-msnbc-cnn-and-hln_21.html), [another Geraldo label](https://archive.org/details/FOXNEWSW_20140316_020000_Geraldo_at_Large) leads to a Justice investigation of the missing Malaysian airliner.
+
+To reproduce the comparison, take the Saturday and Sunday 10 p.m. rows in the Fox News Channel table for each of the 31 linked weeks between October 2013 and May 2014. Compare the exact start in Eastern time, accounting for daylight saving, then read the captions on each recording labeled Geraldo. The weeks come from the four-network ratings posts indexed by *Son of the Bronx*. The sample has gaps and was chosen to investigate a discrepancy. Keep the original denominator. These decisions apply only to those hours and cannot rule out an airing elsewhere in the day.
