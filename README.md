@@ -4,7 +4,7 @@ How much of a channel's programming can we study with the available transcripts?
 
 | Channel | Programs and period | Evidence |
 |---|---|---|
-| [CNN](coverage/cnn_sources.md) | 16 programs, 2000–2024 | Website pages, alternate program codes, caption evidence and [earlier evening counts](coverage/cnn.md) |
+| [CNN](coverage/cnn_history.md) | 16 programs, 2000–2024 | Website pages, alternate program codes, caption evidence and [earlier evening counts](coverage/cnn.md) |
 | [Fox News](coverage/fox_news.md) | 30 programs, 2003–2022 | Website transcripts and excerpts, with separate caption evidence |
 
 Start with the channel page that matches your source. Each links to counts by program and year and the release that supplied the data. The collections cover different programs, periods and types of text. A difference between their percentages cannot tell us which network transcribes more of its broadcasts.

@@ -45,3 +45,12 @@
 !/coverage/cnn_pairs.csv
 !/coverage/cnn_sources.csv
 !/coverage/cnn_sources.md
+!/coverage/cnn_history.md
+!/coverage/cnn_history.csv
+!/coverage/cnn_history.py
+!/coverage/cnn_history_years.csv
+!/coverage/cnn_backfiles.csv
+!/coverage/cnn_dobbs.csv
+!/coverage/cnn_newsbank_inventory.csv
+!/coverage/cnn_newsbank_requests.csv
+!/coverage/test_cnn_history.py
