@@ -6,7 +6,7 @@ The unit in both release summaries is a **program-date**. If two pages cover a p
 
 For a range of years, sum the numerator and denominator separately before dividing. A missing program-year row means that the release calendar has no expected dates for that combination. A zero in a row means the calendar includes dates but the indicated source contributes none.
 
-The [Fox recovery study](fox_recovery.md) adds a [program-year table](fox_recovery.csv) of gains, exclusions and remaining gaps. It uses the same Fox dates as the release summary.
+The [Fox recovery study](fox_recovery.md) adds a [program-year table](fox_recovery.csv) of gains, exclusions and remaining gaps. It uses the same Fox dates as the release summary. The [early interview follow-up](fox_early.md) adds 603 dates, with [page-level receipts](fox_early_pages.csv) and [updated counts](fox_early.csv).
 
 ## Cite a result
 

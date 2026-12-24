@@ -19,3 +19,8 @@
 !/coverage/vanderbilt_years.csv
 !/coverage/vanderbilt_historical_check.csv
 !/coverage/test_vanderbilt.py
+!/coverage/fox_early.md
+!/coverage/fox_early.csv
+!/coverage/fox_early_pages.csv
+!/coverage/early.py
+!/coverage/test_early.py

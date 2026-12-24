@@ -2,6 +2,8 @@
 
 [Program-year table](fox_recovery.csv) · [Release counts](fox_news.md) · [Aggregation code](recovery.py)
 
+**Update.** A [second search for early interviews](fox_early.md) adds 603 dates and brings the combined count to **38,003 of 46,744**. The figures below preserve the first review so readers can trace the change.
+
 We found usable text for **37,400 of 46,744 scheduled program-dates (about 80%)** across 30 programs. Text can be an excerpt. The denominator keeps every date in the [V3.4 inventory](https://doi.org/10.5281/zenodo.25551634), including possible preemptions and dates based on assumed schedules. This is a research estimate for multiple collections. The website release itself supplies 22,870 dates.
 
 ## What changed
@@ -54,7 +56,7 @@ Each date has one primary reason. Other evidence can coexist. None of these cate
 | `timing_or_review` | 64 | Another hour, related material or an unresolved review. |
 | `unmatched` | 2,499 | No usable match or more specific disposition in these sources. |
 
-Of these dates, **7,281 precede July 2, 2009**, the start of the Archive period in this inventory. Access to original early transcripts offers the largest remaining opportunity. For a recent program, inspect the weak matches and schedule conflicts first.
+Of these dates, **7,281 precede July 2, 2009**, the start of the Archive period in this inventory. The [follow-up](fox_early.md) leaves 6,678 early gaps, including 1,524 with NewsBank document numbers to pursue. For a recent program, inspect the weak matches and schedule conflicts first.
 
 ## Airing versus episode
 
