@@ -23,3 +23,11 @@ The source is `coverage.csv` in `CNN-coverage-2010-2024-revision-2.zip`. The ser
 - `additional` counts previously unrepresented dates with a restoration or supplement. Add it to `original` to obtain `combined`.
 
 These figures describe three series. They cannot establish coverage of CNN's entire day or distinguish an original hour from a repeat.
+
+## When an apparent gap is a repeat
+
+A separate review of 23 *Anderson Cooper 360* recording flags from February 2022 through March 15, 2025 found 20 at 11 p.m. Eastern. All 20 have strong dialogue overlap with the 8 p.m. recording on the same date. Between 38% and 80% of the later recording's distinct five-word sequences appear in the earlier one. The preceding available 8 p.m. CNN transcript shares less than 1% in every case. Treat those 20 as provisionally resolved for episode recovery and keep both hours for an exposure study. This selected sample cannot establish a repeat rate.
+
+For June 3, 2022, compare [8 p.m.](https://archive.org/details/CNNW_20220604_000000_Anderson_Cooper_360) with [11 p.m.](https://archive.org/details/CNNW_20220604_030000_Anderson_Cooper_360). About 65% of the late phrases occur in the earlier captions and 61% in [CNN’s 8 p.m. transcript](https://transcripts.cnn.com/show/acd/date/2022-06-03/segment/01). The [June 2 transcript](https://transcripts.cnn.com/show/acd/date/2022-06-02/segment/01) matches about 0.2%. The match persists in every quarter of the late recording. Ads and edits can differ.
+
+The three 8 p.m. flags also have readable captions. Two match the CNN pages for [February 8, 2023](https://transcripts.cnn.com/show/acd/date/2023-02-08/segment/01) and [September 23, 2024](https://transcripts.cnn.com/show/acd/date/2024-09-23/segment/01). The [June 9, 2023 recording](https://archive.org/details/CNNW_20230610_000000_Anderson_Cooper_360) opens with a handoff to Cooper and Tapper and identifies the show. We found no strong same-day page match in the research copy. Keep that as caption evidence only. None of these decisions changes the V6 counts above.

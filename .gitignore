@@ -10,3 +10,7 @@
 !/coverage/cnn.csv
 !/coverage/fox_news.csv
 !/coverage/fox_weekends.csv
+!/coverage/recovery.py
+!/coverage/test_recovery.py
+!/coverage/fox_recovery.csv
+!/coverage/fox_recovery.md

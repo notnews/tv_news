@@ -10,6 +10,8 @@ The Fox website collection contains a transcript or excerpt on **22,870 of 46,74
 | Internet Archive captions | 5,540 | 28,410 |
 | UCLA captions | 2,059 | 30,469 |
 
+See [recovery and remaining gaps](fox_recovery.md) for the separate review of additional captions, corrected pages and licensed documents.
+
 ## Why the source matters
 
 For *The Five*, the website supplies text on 2,297 of 2,995 scheduled dates. Archive captions identify 677 additional dates. A researcher using only the website download would still need to obtain those captions separately.

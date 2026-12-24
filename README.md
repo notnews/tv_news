@@ -9,6 +9,8 @@ How much of a channel's programming can we study with the available transcripts?
 
 Start with the channel page that matches your source. Each links to counts by program and year and the release that supplied the data. The collections cover different programs, periods and types of text. A difference between their percentages cannot tell us which network transcribes more of its broadcasts.
 
+The [Fox recovery study](coverage/fox_recovery.md) compares the released inventory with additional sources and records why dates remain open.
+
 ## How the projects fit together
 
 - [TV News Calendar](https://github.com/notnews/tv_news_calendar) supplies independent expectations for weekday hours in 2022–2025. The older release summaries here retain each collection's own calendar.
