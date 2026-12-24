@@ -14,3 +14,8 @@
 !/coverage/test_recovery.py
 !/coverage/fox_recovery.csv
 !/coverage/fox_recovery.md
+!/coverage/vanderbilt.md
+!/coverage/vanderbilt_days.csv
+!/coverage/vanderbilt_years.csv
+!/coverage/vanderbilt_historical_check.csv
+!/coverage/test_vanderbilt.py

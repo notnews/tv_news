@@ -1,6 +1,6 @@
 # Coverage by channel
 
-[CNN](cnn.md) · [Fox News](fox_news.md)
+[CNN](cnn.md) · [Fox News](fox_news.md) · [What Vanderbilt can establish](vanderbilt.md)
 
 The unit in both release summaries is a **program-date**. If two pages cover a program on one scheduled date, the date counts once. An excerpt can establish that some text exists. It cannot establish how much of the episode survives.
 
