@@ -15,6 +15,8 @@ The [CNN program label audit](coverage/cnn_labels.md) checks all 206 codes, iden
 
 The [CNN repeat review](coverage/cnn_repeats.md) identifies 1,182 likely transcript copies among 1,302 encore notices. Another 73 reuse earlier material but warrant separate records. The schedule stays unchanged.
 
+The [CNN search beyond encore notices](coverage/cnn_unmarked.md) finds 1,490 earlier text matches missed by the V7 exact-copy flag. Recording checks separate likely reruns from date errors and identify missing half-hours.
+
 The [Fox recovery study](coverage/fox_recovery.md) compares the released inventory with additional sources and records why dates remain open.
 
 ## How the projects fit together

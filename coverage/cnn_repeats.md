@@ -1,5 +1,7 @@
 # Which CNN encore pages repeat earlier dialogue?
 
+The [follow-up across all V7 pages](cnn_unmarked.md) adds evidence for unmarked copies, eight metadata fields and [three additional near-copy links](cnn_unmarked_alternatives.csv) for previously labeled pages. The original notice judgments below remain available.
+
 [Decisions by page](cnn_repeats_pages.csv) · [Counts by program code](cnn_repeats_summary.csv) · [Contributions from earlier pages](cnn_repeats_parts.csv) · [Program labels](cnn_labels.md)
 
 CNN flagged 1,302 pages as encores or rebroadcasts in the [V7 notice list](cnn_labels_encores.csv). **1,182 are plausible copies of an earlier transcript.** Another 73 have strong evidence of reused material but merit a separate record. The remaining 47 lack a strong link to earlier dialogue. Each number counts pages. It says nothing about how often the show aired or how many distinct episodes we have.

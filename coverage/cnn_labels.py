@@ -67,6 +67,7 @@ def resolve(page, r):
 
 def attach(path, dest):
     import cnn_repeats
+    import cnn_unmarked
     import pyarrow as pa
     import pyarrow.parquet as pq
 
@@ -84,6 +85,7 @@ def attach(path, dest):
     t = pq.read_table(path, columns=fields)
     changes = index(read("changes"))
     repeats = {r["url"]: r for r in cnn_repeats.reviewed()}
+    reuse = cnn_unmarked.lookup()
     seen = set()
     out = []
     for batch in t.to_batches():
@@ -96,8 +98,10 @@ def attach(path, dest):
             info = resolve(page, r) if r else {}
             if u in repeats:
                 info.update(cnn_repeats.metadata(page, repeats.pop(u)))
+            if u in reuse:
+                info.update(cnn_unmarked.metadata(page, reuse.pop(u)))
             out.append(info)
-    if changes or repeats or len(seen) != 327612:
+    if changes or repeats or reuse or len(seen) != 327612:
         raise ValueError("Incomplete V7 input")
     for name in [
         "program_supported",
@@ -108,6 +112,14 @@ def attach(path, dest):
         "repeat_decision",
         "repeat_copy_of",
         "repeat_recording",
+        "reuse_decision",
+        "reuse_comparison_url",
+        "reuse_conflict_url",
+        "reuse_posting_peer",
+        "reuse_recording",
+        "reuse_recording_status",
+        "reuse_time_proposed",
+        "reuse_date_proposed",
     ]:
         t = t.append_column(
             name, pa.array([r.get(name) for r in out], type=pa.string())

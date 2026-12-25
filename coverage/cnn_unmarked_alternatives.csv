@@ -1,0 +1,4 @@
+url,other_url,match,phrases,other_phrases,shared,ordered,probes,previous,previous_url
+http://transcripts.cnn.com/TRANSCRIPTS/0606/25/acd.01.html,http://transcripts.cnn.com/TRANSCRIPTS/0606/23/acd.02.html,near_copy,8802,8478,8276,8590,38,excerpt,http://transcripts.cnn.com/TRANSCRIPTS/0606/20/acd.01.html
+http://transcripts.cnn.com/TRANSCRIPTS/0703/17/siu.01.html,http://transcripts.cnn.com/TRANSCRIPTS/0703/11/siu.02.html,near_copy,6091,6094,6089,6139,43,edited,http://transcripts.cnn.com/TRANSCRIPTS/0703/16/acd.02.html
+http://transcripts.cnn.com/TRANSCRIPTS/1303/31/cp.01.html,http://transcripts.cnn.com/TRANSCRIPTS/0704/07/cp.01.html,near_copy,10479,10866,10477,10572,42,edited,http://transcripts.cnn.com/TRANSCRIPTS/0612/20/cp.01.html

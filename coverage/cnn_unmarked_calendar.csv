@@ -1,0 +1,37 @@
+date,code,previously_supported,pages,flagged_pages,narrow,additional,decision,reason,recordings
+2015-02-20,cg,1,2,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20150220_210000_The_Lead_With_Jake_Tapper
+2015-09-01,acd,1,2,1,1,0,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20150902_000000_Anderson_Cooper_360
+2015-10-29,cg,1,2,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20151029_200000_The_Lead_With_Jake_Tapper
+2016-01-06,cnnt,1,1,1,1,1,use_captions,The only website page matches another date. Captions cover both halves.,CNNW_20160107_030000_CNN_Tonight_With_Don_Lemon
+2016-02-05,ebo,1,1,1,0,2,use_captions,The only website page matches another date. Captions cover both halves.,CNNW_20160206_000000_Erin_Burnett_OutFront
+2016-02-09,acd,1,1,1,0,0,other_program,"New Hampshire primary. Special 02 matches this hour. AC360 matches February 9, 2017.",CNNW_20160210_010000_Americas_Choice_2016_The_New_Hampshire_Primary
+2016-02-09,cnnt,1,1,1,0,0,other_program,New Hampshire primary. Both halves match special 05.,CNNW_20160210_040000_Americas_Choice_2016_The_New_Hampshire_Primary
+2016-02-09,ebo,1,1,1,0,0,other_program,New Hampshire primary. Both halves match special 01.,CNNW_20160210_000000_Americas_Choice_2016_The_New_Hampshire_Primary
+2016-03-11,es,1,4,4,0,0,other_program,"Debate analysis followed by a special early New Day. All four Early Start pages match March 11, 2019.",CNNW_20160311_090000_Early_Start_With_John_Berman_and_Christine_Romans CNNW_20160311_100000_Early_Start_With_John_Berman_and_Christine_Romans
+2016-07-21,acd,1,1,1,0,0,other_program,Republican convention. Both halves match special 02.,CNNW_20160722_010000_Americas_Choice_2016_Republican_National_Convention
+2016-08-01,cnnt,1,2,1,1,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20160802_030000_CNN_Tonight_With_Don_Lemon
+2016-09-08,ath,1,2,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20160908_150000_At_This_Hour_With_Berman_and_Bolduan
+2016-10-03,ath,1,2,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20161003_150000_At_This_Hour_With_Berman_and_Bolduan
+2016-10-24,ath,1,2,1,1,0,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20161024_150000_At_This_Hour_With_Berman_and_Bolduan
+2016-10-31,ath,1,2,1,1,0,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20161031_150000_At_This_Hour_With_Berman_and_Bolduan
+2016-12-02,ath,1,2,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20161202_160000_At_This_Hour_With_Berman_and_Bolduan
+2017-02-13,es,1,4,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20170213_100000_Early_Start_With_John_Berman_and_Christine_Romans
+2017-02-20,nday,1,6,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20170220_110000_New_Day
+2017-03-23,cnnt,1,2,1,2,0,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20170324_020000_CNN_Tonight_With_Don_Lemon
+2017-03-30,ebo,1,1,1,1,1,use_captions,The only website page matches another date. Captions cover both halves.,CNNW_20170330_230000_Erin_Burnett_OutFront
+2017-06-07,acd,1,2,1,0,2,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20170608_000000_Anderson_Cooper_360
+2017-07-13,nday,1,6,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20170713_110000_New_Day
+2017-12-20,nday,1,6,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20171220_120000_New_Day
+2017-12-22,nday,1,6,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20171222_120000_New_Day
+2018-01-30,acd,1,2,1,2,0,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20180131_040000_Anderson_Cooper_360
+2018-02-13,acd,1,2,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20180214_010000_Anderson_Cooper_360
+2018-03-08,ath,1,2,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20180308_160000_At_This_Hour_With_Kate_Bolduan
+2018-03-20,ath,1,2,1,1,0,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20180320_150000_At_This_Hour_With_Kate_Bolduan
+2018-07-09,acd,1,2,1,1,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20180710_000000_Anderson_Cooper_360
+2018-07-11,ath,1,2,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20180711_150000_At_This_Hour_With_Kate_Bolduan
+2018-12-24,nday,1,5,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20181224_120000_New_Day_With_Alisyn_Camerota_and_John_Berman
+2019-01-24,nday,1,6,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20190124_110000_New_Day_With_Alisyn_Camerota_and_John_Berman
+2019-02-06,ebo,1,1,1,1,1,use_captions,The only website page matches another date. Captions cover both halves.,CNNW_20190207_000000_Erin_Burnett_OutFront
+2019-10-30,nday,1,6,1,0,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20191030_110000_New_Day_With_Alisyn_Camerota_and_John_Berman
+2021-10-04,acd,1,2,1,1,1,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20211005_010000_Anderson_Cooper_360
+2021-10-21,nday,1,6,1,1,0,review_segments,Other V7 pages remain. Assess the candidate windows separately.,CNNW_20211021_110000_New_Day_With_John_Berman_and_Brianna_Keilar

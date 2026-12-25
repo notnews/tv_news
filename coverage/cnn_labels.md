@@ -1,5 +1,7 @@
 # CNN program labels and repeated broadcasts
 
+The [follow-up across all V7 pages](cnn_unmarked.md) adds evidence for unmarked copies, eight metadata fields and [three additional near-copy links](cnn_unmarked_alternatives.csv) for previously labeled pages. The original notice judgments below remain available.
+
 [Findings by code](cnn_labels_summary.csv) · [Page decisions](cnn_labels_changes.csv) · [All code-year headings](cnn_labels_inventory.csv) · [Calendar judgments](cnn_labels_calendar.csv) · [Earlier recovery](cnn_wayback.md)
 
 **Using a CNN page code as a program name can move thousands of pages into the wrong era.** All 327,612 [V7 pages](https://doi.org/10.5281/zenodo.25556385) were checked for title patterns and duplicate text. The file has 206 distinct nonempty codes and 392 incomplete routes without a code. We left those routes incomplete. The separate metadata table preserves every original heading, URL, date, time and text hash.
