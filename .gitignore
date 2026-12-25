@@ -63,3 +63,13 @@
 !/coverage/cnn_handoff_search.csv
 !/coverage/cnn_handoff_archive.csv
 !/coverage/cnn_domestic_requests.csv
+!/coverage/cnn_wayback.md
+!/coverage/cnn_wayback.py
+!/coverage/cnn_wayback_candidates.csv
+!/coverage/cnn_wayback_gaps.csv
+!/coverage/cnn_wayback_index.csv
+!/coverage/cnn_wayback_pages.csv
+!/coverage/cnn_wayback_pairs.csv
+!/coverage/cnn_wayback_years.csv
+!/coverage/test_cnn_wayback.py
+!/coverage/cnn_airdate.csv

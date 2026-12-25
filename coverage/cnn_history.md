@@ -1,6 +1,6 @@
 # Historical CNN transcripts in NewsBank
 
-[Latest counts and follow-up](cnn_handoffs.md) · [Counts after NewsBank](cnn_history_years.csv) · [284 dated decisions](cnn_history.csv) · [Export inventory](cnn_newsbank_inventory.csv) · [CNNfn comparison](cnn_dobbs.csv) · [Prior review](cnn_sources.md)
+[Latest counts](cnn_wayback.md) · [Follow-up](cnn_handoffs.md) · [Counts after NewsBank](cnn_history_years.csv) · [284 dated decisions](cnn_history.csv) · [Export inventory](cnn_newsbank_inventory.csv) · [CNNfn comparison](cnn_dobbs.csv) · [Prior review](cnn_sources.md)
 
 **Five missing editions of Lou Dobbs Tonight survive in the CNNfn export.** All five introductions identify the program, weekday and date. This brings the combined research collection to **37,621 of 39,391 scheduled program-dates** with some text. Eight documented preemptions and 1,762 open dates account for the rest. The [V7 release](https://doi.org/10.5281/zenodo.25556385) and the schedule are unchanged.
 

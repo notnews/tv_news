@@ -1,6 +1,6 @@
 # CNN coverage after checking 11 on-air introductions
 
-[Counts by program and year](cnn_handoffs_years.csv) · [11 decisions](cnn_handoffs.csv) · [Next five searches](cnn_domestic_requests.csv) · [Earlier NewsBank review](cnn_history.md) · [CNN release](cnn_v7.md)
+[Latest counts and archive search](cnn_wayback.md) · [Counts after the pilot](cnn_handoffs_years.csv) · [11 decisions](cnn_handoffs.csv) · [Next five searches](cnn_domestic_requests.csv) · [Earlier NewsBank review](cnn_history.md) · [CNN release](cnn_v7.md)
 
 **We recovered two Larry King Live transcripts on one missing date.** Across 16 programs in 2000–2024 the research collection now has some text for **37,622 of 39,391 scheduled program-dates**. Eight documented preemptions and 1,761 open dates account for the rest. The [release](https://doi.org/10.5281/zenodo.25556385) and the schedule are unchanged. Multiple editions of the same program on the same calendar date count once.
 
