@@ -81,3 +81,15 @@
 !/coverage/cnn_outside.py
 !/coverage/test_cnn_outside.py
 !/coverage/cnn_outside.md
+!/coverage/cnn_labels.md
+!/coverage/cnn_labels.py
+!/coverage/cnn_labels_archive.csv
+!/coverage/cnn_labels_calendar.csv
+!/coverage/cnn_labels_changes.csv
+!/coverage/cnn_labels_duplicates.csv
+!/coverage/cnn_labels_encores.csv
+!/coverage/cnn_labels_inventory.csv
+!/coverage/cnn_labels_recordings.csv
+!/coverage/cnn_labels_similar.csv
+!/coverage/cnn_labels_summary.csv
+!/coverage/test_cnn_labels.py

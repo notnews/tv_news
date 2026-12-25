@@ -11,6 +11,8 @@ Start with the channel page that matches your source. Each links to counts by pr
 
 The [CNN archive follow-up](coverage/cnn_outside.md) reports additional pages outside the calendar and documents 31 program title corrections.
 
+The [CNN program label audit](coverage/cnn_labels.md) checks all 206 codes, identifies reused titles and shows how four program-date decisions affect coverage.
+
 The [Fox recovery study](coverage/fox_recovery.md) compares the released inventory with additional sources and records why dates remain open.
 
 ## How the projects fit together

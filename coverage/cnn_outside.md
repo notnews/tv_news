@@ -18,6 +18,8 @@ These are website holdings across CNN services. A CNN URL alone cannot identify 
 
 Across January 1, 2000 through March 15, 2025, V7 contains no pages on 13 URL dates. This search retained 482 pages across all 13. The earlier calendar search had already recovered programs on eight of them. The other **five dates gained 205 pages**. On April 21, 2000 alone, we retained 36 pages, including [Inside Politics](https://web.archive.org/web/20011109082829/http://www.cnn.com:80/TRANSCRIPTS/0004/21/ip.00.html) and [Moneyline News Hour](https://web.archive.org/web/20011112075740/http://edition.cnn.com:80/TRANSCRIPTS/0004/21/mlld.00.html). This establishes that CNN published transcripts for those dates. It cannot establish full-day coverage or explain why V7 missed them.
 
+The [CNN program label audit](cnn_labels.md) checks all 206 codes, identifies reused titles and shows how four program-date decisions affect coverage.
+
 ## Why the program label matters
 
 The [October 8, 2014 archive](https://web.archive.org/web/20150525194101/http://transcripts.cnn.com/TRANSCRIPTS/1410/08/sgdi.01.html) calls the program *Somebody’s Gotta Do It*. V7 calls the same dialogue *The Van Jones Show*. The two texts have identical words in order after lowercasing and removing punctuation. Both contain 7,521 distinct sequences of five words.
