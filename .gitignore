@@ -73,3 +73,11 @@
 !/coverage/cnn_wayback_years.csv
 !/coverage/test_cnn_wayback.py
 !/coverage/cnn_airdate.csv
+!/coverage/cnn_outside_checks.csv
+!/coverage/cnn_outside_codes.csv
+!/coverage/cnn_outside_days.csv
+!/coverage/cnn_outside_pages.csv
+!/coverage/cnn_outside_titles.csv
+!/coverage/cnn_outside.py
+!/coverage/test_cnn_outside.py
+!/coverage/cnn_outside.md

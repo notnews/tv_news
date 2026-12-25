@@ -8,6 +8,8 @@ For a range of years, sum the numerator and denominator separately before dividi
 
 The [historical CNN review](cnn_history.md) adds five NewsBank transcripts. The [11 follow-up searches](cnn_handoffs.md) recovered two archived King editions on one date. The [systematic archive search](cnn_wayback.md) adds another 19 program-dates. Use the [latest program-year counts](cnn_wayback_years.csv) for the combined collection.
 
+The [CNN archive follow-up](cnn_outside.md) checks another 2,104 pages outside the scheduled dates. Its [title corrections](cnn_outside_titles.csv) apply to the V7 program field. Neither changes the calendar counts.
+
 The [CNN recovery study](cnn_sources.md) adds 61 program-dates to the first V7 review. Its [program-year counts](cnn_sources.csv) and [worklist](cnn_open.csv) distinguish named-program text from evidence of other programming in the same hour.
 
 The [Fox recovery study](fox_recovery.md) adds a [program-year table](fox_recovery.csv) of gains, exclusions and remaining gaps. It uses the same Fox dates as the release summary. The [early interview follow-up](fox_early.md) adds 603 dates, with [page-level receipts](fox_early_pages.csv) and [updated counts](fox_early.csv). The [restricted V3.5 archive](https://doi.org/10.5281/zenodo.25598030) includes the recovered texts and decisions. Start with `EARLY-V3.5.md` for the combined selection.

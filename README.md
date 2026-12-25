@@ -9,6 +9,8 @@ How much of a channel's programming can we study with the available transcripts?
 
 Start with the channel page that matches your source. Each links to counts by program and year and the release that supplied the data. The collections cover different programs, periods and types of text. A difference between their percentages cannot tell us which network transcribes more of its broadcasts.
 
+The [CNN archive follow-up](coverage/cnn_outside.md) reports additional pages outside the calendar and documents 31 program title corrections.
+
 The [Fox recovery study](coverage/fox_recovery.md) compares the released inventory with additional sources and records why dates remain open.
 
 ## How the projects fit together
