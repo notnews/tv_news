@@ -54,3 +54,12 @@
 !/coverage/cnn_newsbank_inventory.csv
 !/coverage/cnn_newsbank_requests.csv
 !/coverage/test_cnn_history.py
+!/coverage/cnn_handoffs.md
+!/coverage/cnn_handoffs.csv
+!/coverage/cnn_handoffs.py
+!/coverage/test_cnn_handoffs.py
+!/coverage/cnn_handoffs_years.csv
+!/coverage/cnn_handoff_captions.csv
+!/coverage/cnn_handoff_search.csv
+!/coverage/cnn_handoff_archive.csv
+!/coverage/cnn_domestic_requests.csv

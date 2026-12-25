@@ -1,6 +1,6 @@
 # CNN recovery across 16 programs
 
-[Later historical review and updated counts](cnn_history.md) · [Counts by program and year](cnn_sources.csv) · [Recording and document decisions](cnn_source_review.csv) · [Open dates](cnn_open.csv) · [First review](cnn_v7.md) · [Restricted V7 release](https://doi.org/10.5281/zenodo.25556385)
+[Latest counts](cnn_handoffs.md) · [Historical review](cnn_history.md) · [Counts by program and year](cnn_sources.csv) · [Recording and document decisions](cnn_source_review.csv) · [Open dates](cnn_open.csv) · [First review](cnn_v7.md) · [Restricted V7 release](https://doi.org/10.5281/zenodo.25556385)
 
 **37,616 of 39,391 scheduled program-dates have some text, about 95%.** The V7 website collection accounts for 37,485 dates. The first review added 70 and this search added 61. The schedule is unchanged. The additions are a separate research collection. V7 itself has not changed.
 

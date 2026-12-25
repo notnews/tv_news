@@ -1,6 +1,6 @@
 # Historical CNN transcripts in NewsBank
 
-[Program-year counts](cnn_history_years.csv) · [284 dated decisions](cnn_history.csv) · [Export inventory](cnn_newsbank_inventory.csv) · [CNNfn comparison](cnn_dobbs.csv) · [Prior review](cnn_sources.md)
+[Latest counts and follow-up](cnn_handoffs.md) · [Counts after NewsBank](cnn_history_years.csv) · [284 dated decisions](cnn_history.csv) · [Export inventory](cnn_newsbank_inventory.csv) · [CNNfn comparison](cnn_dobbs.csv) · [Prior review](cnn_sources.md)
 
 **Five missing editions of Lou Dobbs Tonight survive in the CNNfn export.** All five introductions identify the program, weekday and date. This brings the combined research collection to **37,621 of 39,391 scheduled program-dates** with some text. Eight documented preemptions and 1,762 open dates account for the rest. The [V7 release](https://doi.org/10.5281/zenodo.25556385) and the schedule are unchanged.
 
@@ -39,9 +39,9 @@ A start date establishes a search window only. The [public Access World News tit
 
 We checked three archived exports, each last modified in July 2014. They contain 18,315 CNNfn file rows, 17,285 CNN International file rows and 47,246 CNN Wire file rows. Filtering the source label, including FDCH variants, leaves 18,230, 14,269 and 44,869 respectively. The [inventory](cnn_newsbank_inventory.csv) counts exact program titles across those rows and distinct dates before 2010. International and Wire had no exact title and date matches to the 284 gaps. One International special on July 18, 2007 features Zahn but shares 8,357 of 8,381 phrases with [CNN's existing debate countdown](https://transcripts.cnn.com/TRANSCRIPTS/0707/18/se.01.html). The [handoff](https://transcripts.cnn.com/TRANSCRIPTS/0707/18/sitroom.03.html) also identifies the countdown.
 
-## What to request next
+## How we selected the 11 follow-up searches
 
-Start with the [11 title and date requests](cnn_newsbank_requests.csv) marked `handoff` in the [dated decisions](cnn_history.csv). These **11 dates** have an explicit introduction from an adjacent CNN program, including [Paula Zahn Now on January 29, 2004](https://transcripts.cnn.com/TRANSCRIPTS/0401/29/acd.00.html). Request the U.S. CNN result list with program, publication date, broadcast time and zone if present, headline, record number and word count. Check the nearest day too. A handoff supports a search and earns no text credit.
+The [follow-up review](cnn_handoffs.md) narrows this list to [five searches](cnn_domestic_requests.csv). We started with the [11 title and date requests](cnn_newsbank_requests.csv) marked `handoff` in the [dated decisions](cnn_history.csv). These **11 dates** have an explicit introduction from an adjacent CNN program, including [Paula Zahn Now on January 29, 2004](https://transcripts.cnn.com/TRANSCRIPTS/0401/29/acd.00.html). Request the U.S. CNN result list with program, publication date, broadcast time and zone if present, headline, record number and word count. Check the nearest day too. A handoff supports a search and earns no text credit.
 
 Of 248 dates on or after the listed starts, 243 still lack accepted text. They include the 11 handoffs, 215 ordinary lookups, ten dates with evidence of other programming and seven likely overnight shifts. Of 36 earlier dates, 35 fall in `before_start` and one has overnight evidence. These judgments are selective. Only `recovered` changes the coverage count.
 
