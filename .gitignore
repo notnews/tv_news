@@ -178,3 +178,5 @@
 !/coverage/dating/screen.py
 !/coverage/dating/second.py
 !/coverage/dating/BUILD.md
+!/coverage/cnn_dating_paired.csv
+!/coverage/dating/paired.py

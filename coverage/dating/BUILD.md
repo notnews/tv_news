@@ -10,6 +10,9 @@ The public tables are sufficient to recompute the decisions with `python3 covera
 4. Use the actual words for the [comparisons](../cnn_dating.md). Recordings start in the Eastern clock hour converted to UTC, with CNNW first and an early CNN fallback. The earlier-start search uses CNNW. It can include unrelated shows. The peers file uses V7 and prior accepted supplements. The neighbors file uses V7 alone. Dialogue comparisons use distinct five-word sequences of lowercased ASCII letters and digits.
 5. For older versions, use the earliest indexed legacy capture at the matching path through 2009. Extend the initial set with pages of at least 500 words where a capture predates the candidate. Check either of the first two dialogue alternatives at the same month and day with at least the listed score, or a headline lead above .35 pointing one to three years ahead. Compare versions sharing under 20% of the smaller phrase set against all V7 pages that day, other V7 pages sharing at least two probes occurring on at most 250 pages, and prior supplements. This can miss partial copies. Check the printed date, capture timestamp and story before treating a version as recovered.
 
+6. Check early V7 pairs outside the previous queues. Include the earlier URL of a same-month-and-day pair across years or either side of a consecutive weekday pair with the same code and matching segment or time. Require at least 500 phrases per page. For a final check, include early copies saved before the later page when dates are 360 to 370 days apart, share a day number, or match on segment in selected recurring shows. See paired.py for the codes. In this group the peer is evidence of repeated text, so the search leaves the date proposal blank. Only reviewed differences join the decisions table.
+7. Save the actual replay address for redirects on the same CNN path. The requested timestamp stays in attempts. The comparison labels use at least 90% of the larger set for similar text, under 20% of the smaller for different text, and partial otherwise. An earlier capture can disprove a first appearance even when it cannot date the broadcast. Check versions against the manual notes and the calendar before counting anything.
+
 ## Restricted run
 
 Use a fresh private directory P with at least 4 GB free. Copy these scripts there with cnn_dating.py, cnn_dating_notes.csv, cnn_dialogue.py, cnn_labels.py, cnn_repeats.py, cnn_unmarked.py and their supporting CSV inputs from coverage. The private supplement includes these inputs. Use the sibling fox_news_transcripts checkout as working directory. Set P to an absolute path. Use Python 3.11 or later with NumPy, SciPy and PyArrow. The CNN parser and archive_news_cc use the sibling CNN environment. The V7 file, local repair patch, prior texts in prior.py, cnn-wayback panel and legacy CDX files are required. Keep intermediate outputs private.
@@ -21,7 +24,8 @@ Use a fresh private directory P with at least 4 GB free. Copy these scripts ther
 uv run --no-project --with scikit-learn --with pyarrow python "$P/headline.py"
 .venv/bin/python "$P/second.py"
 .venv/bin/python "$P/older.py"
-.venv/bin/python "$P/documents.py" initial headings cnn_dating_older
+.venv/bin/python "$P/paired.py"
+.venv/bin/python "$P/documents.py" initial headings cnn_dating_older cnn_dating_paired
 ```
 
 The following steps use public Archive and Wayback responses. Cached files are reused. New lookups may change results. Preserve snapshot receipts separately. The comparison skips the peer calculation when its CSV exists. Use a clean directory when inputs change.

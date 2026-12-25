@@ -37,7 +37,12 @@ def main():
     idx = np.load(root / "index.npy", mmap_mode="r")
     refs = {
         r["url"]: r
-        for key in ("initial", "headings", "cnn_dating_older")
+        for key in (
+            "initial",
+            "headings",
+            "cnn_dating_older",
+            "cnn_dating_paired",
+        )
         for r in read(root / (key + ".csv"))
     }
     byid = {}

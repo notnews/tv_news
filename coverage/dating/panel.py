@@ -11,9 +11,11 @@ def main():
     assert len(panel) == 39391
     out = []
     for r in read(root / "cnn_dating_decisions.csv"):
-        if not r["reviewed_date"]:
+        if not (r["reviewed_date"] or r["version"]):
             continue
         for key in ("date", "reviewed_date"):
+            if not r[key]:
+                continue
             p = panel.get((r["code"], r[key]))
             out.append(
                 dict(

@@ -13,14 +13,12 @@ from cnn_dialogue import grams  # noqa: E402
 
 
 def main():
-    pages = {
-        r["rid"]: r
-        for name in ("initial", "headings", "cnn_dating_older")
-        for r in read(root / (name + ".csv"))
-    }
+    pages = {r["rid"]: r for r in read(root / "cnn_dating_pages.csv")}
     checks = read(root / "cnn_dating_notes.csv")
     dates = defaultdict(list)
     for c in checks:
+        if c["rid"] not in pages:
+            continue
         p = pages[c["rid"]]
         for n in [-1, 0, 1]:
             d = str(date.fromisoformat(p["proposal"]) + timedelta(days=n))

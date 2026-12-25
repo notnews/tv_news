@@ -3,20 +3,25 @@
 import gzip
 import hashlib
 import json
+import re
 import sys
+import threading
 import time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 
 import requests
 from cnn_transcripts.parsers import parse_transcript
 
 from frame import cov, private, read, root, save
 
-sys.path.insert(0, str(cov.resolve()))
+sys.path.append(str(cov.resolve()))
+from cnn_dating import comparison  # noqa: E402
 from cnn_dialogue import grams  # noqa: E402
 
+clients = threading.local()
 folder = root / "history"
 folder.mkdir(exist_ok=True)
 
@@ -25,9 +30,30 @@ def fetch(item):
     p, stamp, url = item
     path = folder / (p["rid"] + ".gz")
     ref = f"https://web.archive.org/web/{stamp}id_/{url}"
+    receipt = path.with_suffix(".ref")
+    if path.exists() and receipt.exists():
+        ref = receipt.read_text()
+        stamp = ref.split("/web/")[1][:14]
     if not path.exists():
+        if not hasattr(clients, "session"):
+            clients.session = requests.Session()
         try:
-            resp = requests.get(ref, timeout=35, allow_redirects=False)
+            resp = clients.session.get(ref, timeout=35, allow_redirects=False)
+            if resp.status_code in (301, 302):
+                target = resp.headers.get("Location", "")
+                match = re.fullmatch(
+                    r"https://web[.]archive[.]org/web/([0-9]{14})id_/"
+                    r"https?://(?:transcripts|www)[.]cnn[.]com(?::80)?"
+                    r"(/TRANSCRIPTS/[^?#]+)",
+                    target,
+                    re.I,
+                )
+                if match and url.lower().endswith(match[2].lower()):
+                    ref = target
+                    stamp = match[1]
+                    resp = clients.session.get(
+                        ref, timeout=35, allow_redirects=False
+                    )
         except requests.RequestException as exc:
             print(p["rid"], type(exc).__name__, flush=True)
             return
@@ -36,6 +62,15 @@ def fetch(item):
         if resp.status_code != 200:
             print(p["rid"], resp.status_code, flush=True)
             return
+        captured = resp.headers.get("Memento-Datetime")
+        if (
+            captured
+            and parsedate_to_datetime(captured).strftime("%Y%m%d%H%M%S")
+            != stamp
+        ):
+            print(p["rid"], "capture_mismatch", flush=True)
+            return
+        receipt.write_text(ref)
         path.write_bytes(gzip.compress(resp.content))
     raw = gzip.open(path).read()
     try:
@@ -55,7 +90,7 @@ def fetch(item):
     old = json.load(gzip.open(root / "docs" / (p["rid"] + ".gz"), "rt"))
     a, b = grams(old["text"]), grams(page.text)
     path.with_suffix(".txt").write_text(page.text)
-    return dict(
+    result = dict(
         url=p["url"],
         ref=ref.replace("id_/", "/"),
         html_sha256=hashlib.sha256(raw).hexdigest(),
@@ -68,6 +103,7 @@ def fetch(item):
         archive_phrases=len(b),
         shared=len(a & b),
     )
+    return dict(result, comparison=comparison(result))
 
 
 def main():
@@ -82,8 +118,11 @@ def main():
         read(root / "initial.csv")
         + read(root / "headings.csv")
         + read(root / "cnn_dating_older.csv")
+        + read(root / "cnn_dating_paired.csv")
     ):
-        if p["date"] >= "2010" or p["proposal"] <= p["date"]:
+        if p["date"] >= "2010" or (
+            p["proposal"] and p["proposal"] <= p["date"]
+        ):
             continue
         matches = bykey.get(p["url"].lower().split("/transcripts/")[-1])
         if matches:

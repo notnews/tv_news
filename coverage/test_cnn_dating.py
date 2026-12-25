@@ -26,12 +26,16 @@ class Dating(unittest.TestCase):
     def test_decisions(self):
         rows = c.decisions()
         self.assertEqual(rows, c.read("decisions"))
-        self.assertEqual(len(rows), 293)
+        self.assertEqual(len(rows), 307)
         self.assertEqual(
             Counter(r["basis"] for r in rows if r["basis"]),
-            dict(positive_control=1, recording=3, context=15),
+            dict(positive_control=1, recording=3, context=28),
         )
         for r in c.lookup().values():
+            if not r["reviewed_date"]:
+                self.assertTrue(r["version"])
+                self.assertEqual(r["date"], "2005-07-28")
+                continue
             self.assertNotEqual(
                 date.fromisoformat(r["reviewed_date"]),
                 date.fromisoformat(r["date"]),
@@ -62,6 +66,24 @@ class Dating(unittest.TestCase):
                 min(int(r["phrases"]), int(r["caption_phrases"])),
             )
 
+    def test_capture_evidence(self):
+        r = dict(
+            phrases=1000,
+            archive_phrases=1000,
+            shared=900,
+            captured="20050422",
+            proposal="2006-04-22",
+        )
+        self.assertEqual(c.comparison(r), "text_predates_proposal")
+        self.assertEqual(c.comparison(dict(r, captured="20060422")), "similar")
+        self.assertEqual(c.comparison(dict(r, phrases=2000)), "partial")
+        self.assertEqual(c.comparison(dict(r, shared=1)), "different")
+        self.assertEqual(
+            c.comparison(dict(r, shared=0, phrases=0)), "insufficient"
+        )
+        for row in c.read("history"):
+            self.assertEqual(c.comparison(row), row["comparison"])
+
     def test_versions(self):
         attempted = c.index(c.read("attempts"))
         h = c.index(c.read("history"))
@@ -76,23 +98,39 @@ class Dating(unittest.TestCase):
         }
         v = c.index(c.read("versions"))
         self.assertEqual(set(v), changed)
-        self.assertEqual(len(v), 3)
+        self.assertEqual(len(v), 17)
+        self.assertEqual(len(attempted), 431)
+        self.assertEqual(len(h), len(attempted))
+        heavy = {
+            r["url"]
+            for r in v.values()
+            if int(r["same_day_shared"]) >= 0.4 * int(r["phrases"])
+        }
+        self.assertEqual(
+            heavy,
+            {"http://transcripts.cnn.com/TRANSCRIPTS/0601/17/sitroom.03.html"},
+        )
         for u, p in v.items():
             self.assertEqual(p["date"], h[u]["date"])
             self.assertEqual(p["html_sha256"], h[u]["html_sha256"])
             self.assertEqual(c.lookup()[u]["version"], p["ref"])
-            self.assertLess(int(p["same_day_shared"]), 0.4 * int(p["phrases"]))
-            self.assertLess(
-                h[u]["captured"],
-                c.lookup()[u]["reviewed_date"].replace("-", ""),
-            )
+            self.assertLess(int(p["same_day_shared"]), 0.5 * int(p["phrases"]))
+            self.assertLess(int(p["v7_shared"]), 0.25 * int(p["phrases"]))
+            date_review = c.lookup()[u]["reviewed_date"]
+            if date_review:
+                self.assertLess(h[u]["captured"], date_review.replace("-", ""))
 
     def test_calendar(self):
         rows = c.read("calendar")
         fixes = c.lookup()
         self.assertEqual(
             {(p["url"], p["side"]) for p in rows},
-            {(u, k) for u in fixes for k in ("date", "reviewed_date")},
+            {
+                (u, k)
+                for u in fixes
+                for k in ("date", "reviewed_date")
+                if fixes[u][k]
+            },
         )
         for p in rows:
             self.assertEqual(p["date"], fixes[p["url"]][p["side"]])

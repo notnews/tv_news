@@ -19,6 +19,21 @@ def index(rows):
     return keyed
 
 
+def comparison(row):
+    """Use the entire larger page to avoid treating excerpts as copies."""
+    a, b = (int(row[k]) for k in ("phrases", "archive_phrases"))
+    shared = int(row["shared"])
+    if min(a, b) == 0:
+        return "insufficient"
+    if shared < 0.2 * min(a, b):
+        return "different"
+    if shared < 0.9 * max(a, b):
+        return "partial"
+    if row["captured"] < row["proposal"].replace("-", ""):
+        return "text_predates_proposal"
+    return "similar"
+
+
 def supports(r):
     return r and int(r["shared"]) >= max(300, 0.2 * int(r["phrases"]))
 
@@ -46,6 +61,12 @@ def decisions():
     for r in read("recordings") + read("lead"):
         recordings[r["url"], r["side"]].append(r)
     pages = read("pages")
+    pages.extend(
+        p
+        for key in ("older", "paired")
+        for p in read(key)
+        if p["url"] in versions
+    )
     index(pages)
     result = []
     for p in pages:
