@@ -16,6 +16,8 @@ The [CNN repeat review](cnn_repeats.md) identifies 1,182 likely transcript copie
 
 The [CNN search beyond encore notices](cnn_unmarked.md) finds 1,490 earlier text matches missed by the V7 exact-copy flag. Recording checks separate likely reruns from date errors and identify missing half-hours.
 
+The [CNN date review](cnn_dating.md) finds three more date corrections backed by recordings, 15 supported by context and three earlier transcripts preserved by Wayback. The scheduled program-date counts hold.
+
 The [CNN recovery study](cnn_sources.md) adds 61 program-dates to the first V7 review. Its [program-year counts](cnn_sources.csv) and [worklist](cnn_open.csv) distinguish named-program text from evidence of other programming in the same hour.
 
 The [Fox recovery study](fox_recovery.md) adds a [program-year table](fox_recovery.csv) of gains, exclusions and remaining gaps. It uses the same Fox dates as the release summary. The [early interview follow-up](fox_early.md) adds 603 dates, with [page-level receipts](fox_early_pages.csv) and [updated counts](fox_early.csv). The [restricted V3.5 archive](https://doi.org/10.5281/zenodo.25598030) includes the recovered texts and decisions. Start with `EARLY-V3.5.md` for the combined selection.

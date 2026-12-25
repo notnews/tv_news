@@ -17,6 +17,8 @@ The [CNN repeat review](coverage/cnn_repeats.md) identifies 1,182 likely transcr
 
 The [CNN search beyond encore notices](coverage/cnn_unmarked.md) finds 1,490 earlier text matches missed by the V7 exact-copy flag. Recording checks separate likely reruns from date errors and identify missing half-hours.
 
+The [CNN date review](coverage/cnn_dating.md) finds three more date corrections backed by recordings, 15 supported by context and three earlier transcripts preserved by Wayback. The scheduled program-date counts hold.
+
 The [Fox recovery study](coverage/fox_recovery.md) compares the released inventory with additional sources and records why dates remain open.
 
 ## How the projects fit together

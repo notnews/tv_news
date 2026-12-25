@@ -66,10 +66,12 @@ def resolve(page, r):
 
 
 def attach(path, dest):
-    import cnn_repeats
-    import cnn_unmarked
     import pyarrow as pa
     import pyarrow.parquet as pq
+
+    import cnn_dating
+    import cnn_repeats
+    import cnn_unmarked
 
     if dest.exists():
         raise FileExistsError(dest)
@@ -86,6 +88,7 @@ def attach(path, dest):
     changes = index(read("changes"))
     repeats = {r["url"]: r for r in cnn_repeats.reviewed()}
     reuse = cnn_unmarked.lookup()
+    dates = cnn_dating.lookup()
     seen = set()
     out = []
     for batch in t.to_batches():
@@ -100,8 +103,10 @@ def attach(path, dest):
                 info.update(cnn_repeats.metadata(page, repeats.pop(u)))
             if u in reuse:
                 info.update(cnn_unmarked.metadata(page, reuse.pop(u)))
+            if u in dates:
+                info.update(cnn_dating.metadata(page, dates.pop(u)))
             out.append(info)
-    if changes or repeats or reuse or len(seen) != 327612:
+    if changes or repeats or reuse or dates or len(seen) != 327612:
         raise ValueError("Incomplete V7 input")
     for name in [
         "program_supported",
@@ -120,6 +125,10 @@ def attach(path, dest):
         "reuse_recording_status",
         "reuse_time_proposed",
         "reuse_date_proposed",
+        "dating_date_proposed",
+        "dating_basis",
+        "dating_evidence",
+        "dating_version",
     ]:
         t = t.append_column(
             name, pa.array([r.get(name) for r in out], type=pa.string())
