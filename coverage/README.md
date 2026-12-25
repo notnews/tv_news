@@ -12,6 +12,8 @@ The [CNN archive follow-up](cnn_outside.md) checks another 2,104 pages outside t
 
 The [CNN program label audit](cnn_labels.md) checks all 206 codes, identifies reused titles and shows how four program-date decisions affect coverage.
 
+The [CNN repeat review](cnn_repeats.md) identifies 1,182 likely transcript copies among 1,302 encore notices. Another 73 reuse earlier material but warrant separate records. The schedule stays unchanged.
+
 The [CNN recovery study](cnn_sources.md) adds 61 program-dates to the first V7 review. Its [program-year counts](cnn_sources.csv) and [worklist](cnn_open.csv) distinguish named-program text from evidence of other programming in the same hour.
 
 The [Fox recovery study](fox_recovery.md) adds a [program-year table](fox_recovery.csv) of gains, exclusions and remaining gaps. It uses the same Fox dates as the release summary. The [early interview follow-up](fox_early.md) adds 603 dates, with [page-level receipts](fox_early_pages.csv) and [updated counts](fox_early.csv). The [restricted V3.5 archive](https://doi.org/10.5281/zenodo.25598030) includes the recovered texts and decisions. Start with `EARLY-V3.5.md` for the combined selection.

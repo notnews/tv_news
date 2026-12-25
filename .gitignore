@@ -93,3 +93,14 @@
 !/coverage/cnn_labels_similar.csv
 !/coverage/cnn_labels_summary.csv
 !/coverage/test_cnn_labels.py
+!/coverage/cnn_repeats.md
+!/coverage/cnn_repeats.py
+!/coverage/cnn_repeats_archive.csv
+!/coverage/cnn_repeats_captions.csv
+!/coverage/cnn_repeats_checks.csv
+!/coverage/cnn_repeats_lacc.csv
+!/coverage/cnn_repeats_pages.csv
+!/coverage/cnn_repeats_parts.csv
+!/coverage/cnn_repeats_summary.csv
+!/coverage/cnn_repeats_windows.csv
+!/coverage/test_cnn_repeats.py
